@@ -1,0 +1,5 @@
+# Short, stable legal URLs used by the app (Login, Register, Paywall, AI-consent)
+# point here; map them to the actual pages so they never 404 (App Store review
+# clicks the privacy link).
+/privacy    /privacy-policy      301
+/terms      /terms-of-service    301
